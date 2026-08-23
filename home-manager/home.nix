@@ -100,6 +100,18 @@ let
     alias gacp='git add . && git commit -m "." && git push'
     alias gsp='git stash && git pull && git stash pop'
 
+    # Stable cross-network aliases. ~/.ssh/config routes both through Cloudflare
+    # Access. Interactive shells use mosh-bridged (mosh with its UDP carried inside
+    # the ssh stream — predictive local echo, survives roaming; see
+    # ~/dev/personal/lfg/scripts/mosh-bridged). `ssh pro` / `ssh air` still work
+    # for plain commands, scp, and as the fallback.
+    alias air='mosh-bridged air'
+    alias airt='mosh-bridged air -- /bin/sh -c "PATH=/opt/homebrew/bin:/usr/local/bin:\$PATH exec tmux attach"'
+    alias pro='mosh-bridged pro'
+    alias prot='mosh-bridged pro -- /bin/sh -c "PATH=/opt/homebrew/bin:/usr/local/bin:\$PATH exec tmux attach"'
+    alias sshair='ssh air'
+    alias sshpro='ssh pro'
+
     # Launch a CLI agent inside a tmux session so the lfg control plane can see
     # it. lfg enumerates agent processes and walks each one's parent chain to
     # find its tmux pane (tmuxTargetForPid). A pane is what lets lfg scrape the
