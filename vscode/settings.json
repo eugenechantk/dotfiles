@@ -1,17 +1,77 @@
 {
+  "[swift]": {
+    "editor.defaultFormatter": "vknabel.vscode-swiftformat",
+  },
+  "cursor.cpp.disabledLanguages": ["markdown", "plaintext", "scminput"],
   "editor.accessibilitySupport": "off",
   "editor.codeActionsOnSave": {
     "eslint.autoFixOnSave": "always",
-    "source.organizeImports": "always"
+    "source.organizeImports": "always",
   },
+  "workbench.panel.defaultLocation": "right",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
   "git.openRepositoryInParentFolders": "never",
   "git.rebaseWhenSync": true,
   "git.replaceTagsWhenPull": true,
   "git.verboseCommit": true,
+  "github.copilot.enable": {
+    "*": false,
+    "markdown": false,
+    "plaintext": false,
+    "scminput": false,
+  },
+  "githubIssues.queries": [
+    {
+      "groupBy": ["milestone"],
+      "label": "My Issues",
+      "query": "is:open assignee:${user} repo:${owner}/${repository}",
+    },
+    {
+      "label": "Created Issues",
+      "query": "author:${user} state:open repo:${owner}/${repository} sort:created-desc",
+    },
+    {
+      "label": "Recent Issues",
+      "query": "state:open repo:${owner}/${repository} sort:updated-desc",
+    },
+  ],
+  "githubPullRequests.createOnPublishBranch": "never",
+  "githubPullRequests.pullBranch": "never",
   "javascript.updateImportsOnFileMove.enabled": "always",
+  "jest.runMode": "on-demand",
+  "lldb.launch.expressions": "native",
+  "lldb.library": "/Applications/Xcode.app/Contents/SharedFrameworks/LLDB.framework/Versions/A/LLDB",
+  "problems.decorations.enabled": true,
+  "python.terminal.activateEnvironment": false,
+  "terminal.integrated.env.osx": {
+    "Q_NEW_SESSION": "1"
+  },
   "terminal.integrated.scrollback": 20000,
   "typescript.updateImportsOnFileMove.enabled": "always",
-  "python.terminal.activateEnvironment": false
+  "vs-kubernetes": {
+    "vs-kubernetes.minikube-show-information-expiration": "2025-11-24T13:51:25.217Z",
+    "vscode-kubernetes.helm-path-mac": "/Users/eugenechan/.vs-kubernetes/tools/helm/darwin-arm64/helm",
+    "vscode-kubernetes.minikube-path-mac": "/Users/eugenechan/.vs-kubernetes/tools/minikube/darwin-arm64/minikube",
+  },
+  "vscode-kubernetes.log-viewer.destination": "Webview",
+  "vscode-kubernetes.log-viewer.follow": false,
+  "vscode-kubernetes.log-viewer.since": 300,
+  "vscode-kubernetes.log-viewer.tail": -1,
+  "vscode-kubernetes.log-viewer.timestamp": false,
+  "vscode-kubernetes.log-viewer.wrap": false,
+  "git.autorefresh": true,
+  "git.ignoreRebaseWarning": true,
+  "claudeCode.preferredLocation": "panel",
+  "git.confirmSync": false,
+  "accessibility.signals.terminalBell": {
+    "sound": "on",
+  },
+  "terminal.integrated.enableVisualBell": true,
+  "remote.SSH.remotePlatform": {
+    "hostinger": "linux"
+  },
+  "workbench.preferredLightColorTheme": "Cursor Dark",
+  "window.systemColorTheme": "dark",
+  "window.autoDetectColorScheme": false,
 }
